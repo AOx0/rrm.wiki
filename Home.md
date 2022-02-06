@@ -21,3 +21,10 @@ Game-Path/
     - Mods/
     ...
 ```
+
+
+# Tested in
+- MacOS
+- Windows
+
+Tests for linux would be nice :D 
