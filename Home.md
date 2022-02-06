@@ -14,3 +14,10 @@ To make it easier to start well run the following as the very first command:
 
 After that, you can normally run any other command. This is the recommended way, although it's not a 100% necessary
 
+The game path is defined as the folder which contains a folder named `Mods`, no other game path is valid:
+
+```
+Game-Path/
+    - Mods/
+    ...
+```
