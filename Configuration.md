@@ -1,4 +1,3 @@
-## Configuration
 To set configuration values like game installation path and whether `rrm` should use `more` to display its output or not, you can use the `set` subcommand. The configuration file is available in `$USER_HOME/.rrm/config` on macOS, Linux, and Windows with a JSON format. 
 
 For example, to set the path were RimWorld is installed, you can use:
