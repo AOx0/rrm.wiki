@@ -1,3 +1,7 @@
+# 0.0.1-alpha.7
+
+- Dependencies update
+
 # 0.0.1-alpha.4
 
 - Stable mod installer `rrm help install`
