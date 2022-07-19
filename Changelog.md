@@ -1,3 +1,10 @@
+# 0.0.1-alpha.9
+
+- Improved ui (Installer)
+- Improve url parsing
+- Improve dependencies handling
+- Add clear status messages
+
 # 0.0.1-alpha.7
 
 - Dependencies update
